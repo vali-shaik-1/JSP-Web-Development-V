@@ -1,0 +1,22 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+#main_container{
+    width: 600px;
+    height: 600px;
+    /* background-color: skyblue; */
+    margin:125px auto;
+    border-radius: 30%;
+    background-image: url(../../assets/images/moon_image1.png),url(../../assets/images/Space.png) ;
+    background-size: 90%;
+    background-position: center;
+    background-repeat: no-repeat,repeat;
+    cursor: pointer;
+    transition: all 5s;
+}
+#main_container:hover{
+    background-image:url(../../assets/images/Sun.png), url(../../assets/images/bluesky_image.png);
+    background-size: 100% , 200%;
+    background-repeat: no-repeat;
+}

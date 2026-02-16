@@ -1,0 +1,34 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+#image_containers{
+    border-bottom: 50px solid black;
+    cursor: pointer;
+}
+.images{
+    transition: margin-left 5s;
+    width: 250px;
+}
+#image_containers:hover>.images{
+    margin-left: 85%;
+}
+#bicycle_image{
+    transition-timing-function: ease;
+}
+#bike_image{
+    transition-timing-function: ease-in;
+    transition-delay: 5s;
+}
+#car_image{
+    transition-timing-function: ease ease-out;
+    transition-delay: 10s;
+}
+#bus_image{
+    transition-timing-function: ease-in-out;
+    transition-delay: 15s;
+}
+#bull_dozzer_image{
+    transition-timing-function: linear;
+    transition-delay: 20s;
+}

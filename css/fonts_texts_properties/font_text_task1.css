@@ -1,0 +1,30 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+@font-face {
+    font-family: ProductSans;
+    src: url(../../assets/fonts/Product_Sans_Regular.ttf);
+}
+.headings{
+    width: fit-content;
+    font-family: ProductSans;
+    font-size: 90px;
+    margin: 100px auto;
+    /* background-color: aqua; */
+    text-align: cente10
+}
+#core_java_heading{
+    color: greenyellow;
+    text-shadow: 5px 5px 5px gray,10px 10px 10px gray,15px 15px 15px gray,20px 20px 20px gray,
+                    25px 25px 25px gray,30px 30px 30px gray,35px 35px 35px gray,40px 40px 40px gray,
+                    45px 45px 45px gray,50px 50px 50px gray,55px 55px 55px gray,60px 60px 60px gray;
+}
+#advanced_java_heading{
+    text-shadow: 0px 0px 10px red,0px 0px 20px red,0px 0px 30px red,
+    0px 0px 40px red,0px 0px 50px red,0px 0px 60px red;
+}
+#indian_flag_patter{
+    color: whitesmoke;
+    text-shadow: -5px -5px 0px orange,5px 5px 0px green ;
+}

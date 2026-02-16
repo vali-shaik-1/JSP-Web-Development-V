@@ -1,0 +1,69 @@
+.border_containers{
+    width: 200px;
+    height: 200px;
+    background-color: skyblue;
+    float: left;
+    border-width: 40px;
+    border-color: red;
+}
+
+.border_containers_sh{
+     width: 200px;
+    height: 200px;
+    background-color: skyblue;
+    float: left;
+    border-width: 40px;
+    border-color: red;
+}
+#solid_border_container{
+    border-style: solid;
+}
+#dashed_border_container{
+    border-style: dashed;
+}
+#dotted_border_container{
+    border-style: dotted;
+}
+#double_border_container{
+    border-style: double;
+}
+#inset_border_container{
+    border-style: inset;
+}
+#outset_border_container{
+    border-style: outset;
+}
+#groove_border_container{
+    border-style: groove;
+}
+#ridge_border_container{
+    border-style: ridge;
+}
+#shorthand_border_property_container{
+    /* specific border properties */
+    border-width: 40px;
+    border-style: solid;
+    border-color: aquamarine;
+    /* shorthand border property */
+    border:  40px dashed green;
+}
+#mixed_border_container{
+    /* specific side specific border properties  */
+    border-top-width: 40px;
+    border-top-style: solid;
+    border-top-color: orange;
+    border-right-width: 40px;
+    border-right-style: dotted;
+    border-right-color: gray;
+    border-bottom-width: 40px;
+    border-bottom-style: double;
+    border-bottom-color: orange;
+    border-left-width: 40px;
+    border-left-style: dashed;
+    border-left-color: gray;
+    /* specific side shorthand border properties */
+    border-top: 40px solid orange;
+    border-right: 40px dotted gray;
+    border-bottom: 40px double orange;
+    border-left: 40px dashed gray;
+}

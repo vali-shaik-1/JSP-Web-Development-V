@@ -1,0 +1,51 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: ProductSans;
+}
+@font-face {
+    font-family: ProductSans;
+    src: url(../../assets/fonts/Product_Sans_Regular.ttf);
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+}
+
+#shoe_container{
+    width: 25vw;
+    height: 50vh;
+    background-image: radial-gradient(circle at top,black,white,red);
+    position: relative;
+    top: 25vh;
+    left: 37.5vw;
+    border-radius: 6vw;
+    cursor: pointer;
+}
+#shoe_image{
+    width: 90%;
+    position: absolute;
+    bottom: 30%;
+    left: 5%;
+    transition: transform 200ms;
+}
+#shoe_container:hover>#shoe_image{
+    transform: translate(-80%,-55%) rotateZ(-90deg) scale(2);
+}
+.shoe_tools{
+    width: 73%;
+    font-size: 2.25em;
+    position: relative;
+    top:25% ;
+    left:28%;
+    color: transparent;
+    transition: color 250ms 100ms;
+}
+#shoe_description{
+    font-size: 1.5em;
+}
+#shoe_container:hover>.shoe_tools{
+    color: black;
+}

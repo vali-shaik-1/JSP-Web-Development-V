@@ -1,0 +1,63 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#samsung_loaders_container{
+    width: 60vh;
+    height: 60vh;
+    animation: toAnimateSamsungContainer 2500ms linear  infinite normal both;
+    animation-play-state: paused;
+}
+.samsung_loaders{
+    width: 50%;
+    height: 50%;
+    float: left;
+    animation: toAnimateSamsungLoaders 1000ms ease-in-out  infinite alternate both;
+}
+.black_container{
+    background-color: black;
+}
+.gray_container{
+    background-color: grey;
+}
+#first_container{
+    border-radius: 40% 40% 0% 40%;
+}
+#second_container{
+    border-radius: 40% 40% 40% 0%;
+}
+#third_container{
+    border-radius: 40% 0% 40% 40%;
+}
+#fourth_container{
+    border-radius: 0% 40% 40% 40%;
+}
+
+
+/* animation logics */
+@keyframes toAnimateSamsungContainer{
+    from{
+        transform: rotateZ(0deg);
+    }
+    to{
+        transform: rotateZ(360deg);
+    }    
+}
+
+@keyframes toAnimateSamsungLoaders {
+    from,to{
+        transform: scale(0.9);
+    }
+    50%{
+        border-radius: 50%;
+    }
+    
+}

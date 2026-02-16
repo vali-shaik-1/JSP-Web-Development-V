@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Selectors</title>
+    <link rel="stylesheet" href="Simple_Selectors.css">
+</head>
+<body>
+    <h1 id="core_java_heading">Core Java</h1>
+    <h1 id="web_development_heading">Web developmenet</h1>
+
+    <p id="paragraph_corejava">
+        Core Java is object oriented,multi-threaded programming language.
+    </p>
+    <p id="paragraph_webdevelopment">
+        WebDevelopment is the process of designing and developing the front-end of the web pages by using the web technologies.
+    </p>
+    <form action="">
+        <input type="text" name="Username" id="username_inputbox" placeholder="Username">
+        <input type="password" name="Password" id="password_inputbox" placeholder="Password">
+    </form>
+    <br><br>
+    <button id="log_in_button">LogIn</button>
+    <button id="sign_up_button">SignUp</button>
+
+    <!--class selector  -->
+    <h1 class="text_darkgreen">HeadingOne</h1>
+    <p class="text_darkgreen">ParagraphContent</p>
+    <i class="text_darkgreen increase_font_size background_lightgreen">Italic Content</i>
+    <b class="text_darkgreen increase_font_size background_lightgreen">Bold Content</b>
+    <q class="text_darkgreen increase_font_size border_darkgreen">Quotes Content</q>
+
+    <br>
+    <table id="song_details_table">
+        <thead>
+            <!-- 1st row  -->
+            <tr>
+                <th class="song_detail_table_headings">Song <br> name</th>
+                <th class="song_detail_table_headings">Singer <br> name</th>
+                <th class="song_detail_table_headings">Composer <br> Name</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- 2nd row  -->
+            <tr>
+                <td class="song_detail_table_datas">Chilipiga</td>
+                <td class="song_detail_table_datas" rowspan="4">Karthik</td>
+                <td class="song_detail_table_datas" rowspan="2">HarrisJayaraj</td>
+            </tr>
+            <tr>
+                <td class="song_detail_table_datas">Oka Maaru</td>
+            </tr>
+            <tr>
+                <td class="song_detail_table_datas">Valukalla</td>
+                <td class="song_detail_table_datas">DSP</td>
+            </tr>
+            <tr>
+                <td class="song_detail_table_datas">Ninjagna</td>
+                <td class="song_detail_table_datas">MickyJMeyer</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

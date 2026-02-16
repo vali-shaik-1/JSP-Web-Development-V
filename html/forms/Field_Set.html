@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Field Set</title>
+</head>
+<body>
+    <fieldset style="border: 3px solid darkblue; width: fit-content;font-size: 25px;">
+        <legend style="text-align: center;"><center>Delivery <br>Informations</center></legend>
+        <form action="">
+        <table>
+            <tbody>
+                <!-- 1st row  -->
+                <tr>
+                    <td><label for="">Customer Name</label></td>
+                    <td><input style="border: 1px solid darkblue; outline: none;" type="text" name="CustomerName" id="customer_name_inputbox"></td>
+                </tr>
+                <!-- 2nd row  -->
+                <tr>
+                    <td><label for="">Product</label></td>
+                    <td><input style="border: 1px solid darkblue; outline: none;" type="text" name="Product" id="product_inputbox"></td>
+                </tr>
+                <!-- 3rd row  -->
+                 <td colspan="2">
+                    <textarea placeholder="Address" address" id="address_inputbox" style="resize: none;outline: none; border: 1px solid darkblue;" cols="43" rows="4"></textarea>
+                 </td>
+                 <!-- 4th row  -->
+                <tr>
+                    <td><label for="">Mobile Number</label></td>
+                    <td><input style="border: 1px solid darkblue; outline: none;" type="tel" name="MobileNumber" id="mobile_number_inputbox"></td>
+                    
+                </tr>
+                  <!-- 5th row -->
+                <tr>
+                    <td style="text-align: center;"> <input style="border: none; outline: none; border-radius: 10px; background-color: red; color: yellow; cursor: pointer; font-size: 25px;" type="submit" value="Deliver"></td>
+                    <td style="text-align: center;"><input style="border: none; outline:none ; border-radius: 10px; background-color: red; color: yellow; cursor: pointer ;font-size: 25px;" type="reset" value="Cancel"></td>
+                </tr>
+            </tbody>
+        </table>
+        </form>
+    </fieldset>
+</body>
+</html>

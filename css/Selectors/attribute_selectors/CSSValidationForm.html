@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSSValidationForm</title>
+    <link rel="stylesheet" href="CSSValidationForm.css">
+</head>
+<body>
+    <form action="" id="CSSValidationForm">
+        <h1 id="validation_form_heading">Validation Form</h1>
+        <input type="text" name="Username" id="username_inputbox" class="inputboxes" placeholder="Username" minlength="4" maxlength="10">
+        <br>
+        <input type="password" name="Password" id="password_inputbox" class="inputboxes" placeholder="Password" minlength="4" maxlength="10">
+        <br>
+        <input type="number" name="Age" id="age_inputbox" class="inputboxes" placeholder="Age" min="18" max="32">
+        <br>
+        <div class="gender_division_container">
+            <label for="Gender">Gender</label>
+            <input type="radio" name="Gender" id="male_radio_button" class="radio_buttons"> <label for="">Male</label>
+            <input type="radio" name="Gender" id="female_radio_button" class="radio_buttons"> <label for="">Female</label>
+            <input type="radio" name="Gender" id="others_radio_button" class="radio_buttons"> <label for="">Others</label>
+        </div>
+        <div id="termsandconditions_container">
+            <input type="checkbox" name="TermsandConditions" id="termsandconditions"> <label for="">Terms and Conditions</label>
+        </div>
+        <br>
+        <input type="submit" value="Validate" id="validate_button">
+    </form>
+</body>
+</html>

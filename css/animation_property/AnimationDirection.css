@@ -1,0 +1,33 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: ProductSans;
+}
+@font-face{
+    font-family: ProductSans;
+    src: url(../../assets/fonts/Product_Sans_Regular.ttf);
+}
+body{
+    overflow: hidden;
+}
+#web_development_heading{
+    color: darkblue;
+    animation-name: toAnimateWebDevelopmentHeading;
+    animation-duration: 2000ms;
+    animation-iteration-count: infinite;
+    /* animation-direction: normal; (normal will control the animation effect direction from "from state" and to "to state" and the animation will flicker) */
+    /* animation-direction: reverse;(reverse will control the animation effect direction from "to state" and to "from state" and the animation will flicker) */
+    /* animation-direction: alternate;(alternate will control the animation effect direction from "from state" and to "to state" and the animation will not flicker) */
+    /* animation-direction: alternate-reverse;(alternate-reverse will control the animation effect direction from "to state" and to "from state" and the animation will not flicker) */
+    animation-direction: alternate;
+}
+/* animation logics */
+@keyframes toAnimateWebDevelopmentHeading{
+    from{
+        transform: translateX(-50%);
+    }
+    to{
+        font-size: 100px;
+        transform: translateX(20%);
+    }
+}

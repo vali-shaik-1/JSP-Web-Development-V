@@ -1,0 +1,32 @@
+body{
+    background-color: black;
+}
+#colors_table{
+    height: 715px;
+    width: 90%;
+}
+.table_headings{
+    color: white;
+}
+
+.red_cells{
+    background-color: red;
+}
+.orange_cells{
+    background-color: orange;
+}
+.yellow_cells{
+    background-color: yellow;
+}
+.green_cells{
+    background-color: green;
+}
+.skyblue_cells{
+    background-color: skyblue;
+}
+.darkblue_cells{
+    background-color: darkblue;
+}
+.purple_cells{
+    background-color: purple;
+}

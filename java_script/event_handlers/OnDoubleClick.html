@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OnDoubleClickEventHandlers</title>
+    <script src="OnDoubleClick.js" defer></script>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+            font-family: ProductSans;
+        }
+        @font-face {
+            font-family: productSans;
+            src: url(../../assets/fonts/Product_Sans_Regular.ttf);
+        }
+        #buttons_container{
+            height: 20vw;
+            width: 30vw;
+            background-color: darkgray;
+            padding: 2vw;
+            border-radius: 50%;
+            display: flex;
+            flex-direction: row;
+            justify-content: flex-end;
+            align-items: center;
+            column-gap: 2vw;
+            position: absolute;
+            top: -3vw;
+            left: -8vw;
+        }
+        .buttons{
+            font-size: 1vw;
+            outline: none;
+            border: none;
+            color:white;
+            border-radius: 2vw;
+            padding: 1vw;
+            cursor: pointer;
+        }
+        #red_button{
+            background-color: red;
+        }
+        #green_button{
+            background-color: green;
+        }
+        #darkblue_button{
+            background-color: darkblue;
+        }
+    </style>
+</head>
+<body>
+    <div id="buttons_container">
+        <button class="buttons" id="red_button" ondblclick="toChangeBodyBackgroundColor('red')">Red</button>
+        <button class="buttons" id="green_button" ondblclick="toChangeBodyBackgroundColor('green')">Green</button>
+        <button class="buttons" id="darkblue_button" ondblclick="toChangeBodyBackgroundColor('darkblue')">DarkBlue</button>
+    </div>
+</body>
+</html>

@@ -1,0 +1,149 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(../assets/images/tiny_plants_image.jpg);
+    background-size: 100%;
+    backdrop-filter: blur(10px);
+}
+#souls_container{
+    width: 10vw;
+    height: 20vh;
+    position: relative;
+}
+.souls{
+    width:50%;
+    height: 50%;
+    background-color: skyblue;
+    border-radius: 50%;
+    position: absolute;
+    filter: opacity(50%);
+}
+.souls:first-child{
+    animation: toAnimateFirstHalfSoul 2000ms linear  infinite alternate both;
+}
+.souls:nth-child(2){
+    /* animation: toAnimateSecondHalfSoul 20000ms linear  infinite alternate both; */
+
+}
+.souls:nth-child(2){
+    /* animation: toAnimateFirstHalfSoul 20000ms linear  infinite alternate both; */
+
+}
+.souls:nth-child(3){
+    /* animation: toAnimateSecondHalfSoul 2000ms linear  infinite alternate both; */
+
+}
+.souls:nth-child(4){
+    /* animation: toAnimateFirstHalfSoul 20000ms linear  infinite alternate both; */
+
+}
+.souls:nth-child(5){
+    /* animation: toAnimateSecondHalfSoul 20000ms linear  infinite alternate both; */
+
+}
+.souls:nth-child(6){
+    /* animation: toAnimateFirstHalfSoul 20000ms linear  infinite alternate both; */
+
+}
+.souls:nth-child(7){
+    /* animation: toAnimateSecondHalfSoul 20000ms linear  infinite alternate both; */
+
+}
+.souls:nth-child(8){
+    /* animation: toAnimateFirstHalfSoul 20000ms linear  infinite alternate both; */
+    
+}
+.souls:nth-child(9){
+    /* animation: toAnimateSecondHalfSoul 20000ms linear  infinite alternate both; */
+}
+.souls:last-child{
+    /* animation: toAnimateFirstHalfSoul 20ms linear  infinite alternate both; */
+
+}
+
+#signup_container{
+    width: 80vw;
+    height: 80vh;
+    background-color: transparent;
+    border: 0.2vw solid white;
+    border-radius: 10vw;
+    position: absolute;
+    top: 3%;
+    left: 2%;
+}
+
+/* Animation Logics */
+@keyframes toAnimateFirstHalfSoul{
+    from{
+        transform: translate(00vw,10vw);
+    }
+    10%{
+        transform: translate(0vw,0vw);
+    }
+    20%{
+        transform: translate(2vw,2vw);
+    }
+    30%{
+        transform: translate(4vw,4vw);
+    }
+    40%{
+        transform: translate(5vw,5vw);
+    }
+    50%{
+        transform: translate(4vw,4vw);
+    }
+    60%{
+        transform: translate(3vw,3vw);
+    }
+    70%{
+        transform: translate(5vw,3vw);
+    }
+    80%{
+        transform: translate(2vw,2vw);
+    }
+    90%{
+        transform: translate(0vw,0vw);
+    }
+    to{
+        transform:translate(4vw,10vw);
+    }
+}
+/* Animation Logics */
+@keyframes toAnimateSecondHalfSoul{
+    from{
+        transform: translate(90vw,10vw);
+    }
+    10%{
+        transform: translate(100vw,0vw);
+    }
+    20%{
+        transform: translate(80vw,20vw);
+    }
+    30%{
+        transform: translate(60vw,40vw);
+    }
+    40%{
+        transform: translate(50vw,50vw);
+    }
+    50%{
+        transform: translate(80vw,45vw);
+    }
+    60%{
+        transform: translate(70vw,30vw);
+    }
+    70%{
+        transform: translate(60vw,35vw);
+    }
+    80%{
+        transform: translate(90vw,20vw);
+    }
+    90%{
+        transform: translate(75vw,25vw);
+    }
+    to{
+        transform:translate(80vw,0vw);
+    }
+}

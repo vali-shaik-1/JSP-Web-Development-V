@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&display=swap');
+
+.headings{
+    font-size: 60px;
+    background-color: lightgreen;
+    color: darkslateblue;
+    text-align: center;
+}
+#web_development_heading{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+#core_java_heading{
+    font-family: Fontdiner Swanky;
+}
+
+#advanced_java_heading{
+    font-family: DynaPuff;
+}
+@font-face {
+    font-family:Kayla ;
+    src: url(../../assets/fonts/Kayla.otf);
+}
+#machine_learning{
+    font-family: Kayla;
+}
+@font-face{
+    font-family: ProductSans;
+    src: url(../../assets/fonts/Product_Sans_Regular.ttf);
+}
+#gooogle_doodle_heading{
+    font-family: ProductSans;
+}

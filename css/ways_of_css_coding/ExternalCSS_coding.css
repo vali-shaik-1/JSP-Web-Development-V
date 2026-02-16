@@ -1,0 +1,23 @@
+body{
+    font-size: 30px;
+}
+h1{
+    /* property:value; */
+    color:black;
+    background-color: aquamarine;
+}
+p{
+    /* property:value; */
+    background-color: aqua;
+    color: red;
+}
+button{
+    /* property:value; */
+    font-size: 30px;
+    background-color: skyblue;
+    color: black;
+    border: none;
+    border-radius: 40px;
+    outline: none;
+    cursor: pointer;
+}

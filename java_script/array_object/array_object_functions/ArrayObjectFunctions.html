@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArrayObjectFunctions</title>
+    <script src="ArrayObjectFunctions.js" defer></script>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+        }
+        body{
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        @font-face {
+            font-family: ProductSans;
+            src: url(../../../assets/fonts/Product_Sans_Regular.ttf);
+        }
+        #song_details_table{
+            font-family: ProductSans;
+            font-size: 3em;
+            
+        }
+        #song_details_table_caption{
+            background-color: black;
+            color: orange;
+            font-size: 1.5em;
+            border-radius: 0.5em;
+            padding: 2vw;
+        }
+        #song_details_table_head{
+            background-color: purple;
+            color: white;
+        }
+        #song_details_table_body{
+            background-color: gray;
+            text-align: center;
+            padding: 2vh;
+        }
+        .song_details_table_head_cells{
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <table id="song_details_table">
+        <caption id="song_details_table_caption">Song Details Table</caption>
+        <thead id="song_details_table_head">
+            <tr id="song_details_table_row">
+                <th class="song_details_table_head_cells">Song<br>Name</th>
+                <th class="song_details_table_head_cells">Composer<br>Name</th>
+                <th class="song_details_table_head_cells">Singer<br>Name</th>
+            </tr>
+
+        </thead>
+        <tbody id="song_details_table_body"></tbody>
+    </table>
+    
+</body>
+</html>

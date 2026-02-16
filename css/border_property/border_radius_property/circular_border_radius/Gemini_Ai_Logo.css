@@ -1,0 +1,38 @@
+@font-face {
+    font-family: ProductSans;
+    src: url(../../../../assets/fonts/Product_Sans_Regular.ttf);
+}
+#gemini_logo{
+    width: 700px;
+    height: 700px;
+    background-image: radial-gradient(circle at left,blue,purple,pink);
+}
+.circle_logo{
+    width: 50%;
+    height: 50%;
+    float: left;
+}
+#first_circle{
+    background-color: white;
+    border-radius: 0% 0% 100% 0%;
+}
+#second_circle{
+    background-color: white;
+    border-radius: 0% 0% 0% 100%;
+}
+#third_circle{
+    background-color: white;
+    border-radius: 0% 100% 0% 0%;
+}
+#forth_circle{
+    background-color: white;
+    border-radius: 100% 0% 0% 0%;
+}
+#gemini_heading{
+    font-family: ProductSans;
+    font-size: 200px;
+    background-image: linear-gradient(to right,blue,purple,pink);
+    background: linear-gradient(135deg, #a855f7, #6366f1);
+    background-clip: text;
+    color: transparent;
+}

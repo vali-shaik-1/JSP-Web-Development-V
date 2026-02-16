@@ -1,0 +1,123 @@
+/* universal selector   */
+*{
+    font-size: 30px;
+}
+
+/* element selector  */
+/* h1{
+    font-size: 40px;
+    color: yellowgreen;
+}
+p{
+    color: blue;
+    background-color: lightgreen;
+    width: 50%;
+    float: left;
+}
+input{
+    outline: none;
+    border: 2px solid brown;
+    color: red;
+}
+button{
+    outline: none;
+    border: none;
+    font-size: 45px;
+    background-color: red;
+    color: white;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+/* id selector  */
+/* h1{
+  font: 50px;
+}
+#core_java_heading{
+    color:red
+}
+#web_development_heading{
+    color:green
+}
+
+button{
+    font-size: 50px;
+    color: white;
+    background-color: red;
+    outline: none;
+    border: none;
+    border-radius: 30px;
+}
+
+#log_in_button{
+    background-color: royalblue;
+}
+#sign_up_button{
+    background-color: red;
+}
+input{
+    outline: none;
+}
+#username_inputbox{
+    color: rebeccapurple;
+}
+#password_inputbox{
+    color: darkcyan;
+}
+#paragraph_corejava{
+    color: blue;
+    background-color: darkcyan;
+} */
+
+/* class selector  */
+.text_darkgreen{
+    color: darkgreen;
+}
+.increase_font_size{
+    font-size: 50px;
+    text-align: center;
+}
+.border_darkgreen{
+    border: 1px solid green;
+}
+.background_lightgreen{
+    background-color: lightgreen;
+}
+
+#song_details_table{
+    background-color: gray;
+}
+
+#song_details_table{
+    font-size: 35px;
+}
+/* group selector  */
+.song_detail_table_datas,
+.song_detail_table_headings{
+    background-color: royalblue;
+    color: white;
+}
+.song_detail_table_datas{
+    font-size: 35px;
+    text-align: center;
+}
+
+/* 
+
+#id_value_one,#id_value_two,#id_value_three{
+  property: value;
+}
+
+.class_value_one,.class_value_two,.class_value_three{
+  property: value;
+}
+
+  #id_value_one,.class_value_two,tagname{
+  property: value;
+}
+
+tagname_one,tagname_two,tagname_three{
+  property: value;
+}
+
+*/

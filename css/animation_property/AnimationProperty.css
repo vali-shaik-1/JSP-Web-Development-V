@@ -1,0 +1,47 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    background-color: black;
+}
+
+#red_ball_container{
+    width: 100px;
+    height: 100px;
+    background-color:crimson;
+    border-radius: 50%;
+    cursor: pointer;
+}
+#red_ball_container:hover{
+    animation-name:toAnimateRedBallUndergoWpattern;
+    animation-duration: 5s;
+    animation-timing-function: linear;
+    animation-delay: 0s;
+    animation-iteration-count: infinite;
+
+}
+@keyframes toAnimateRedBallUndergoWpattern{
+    /* key frames */
+
+    /* 1st frame */
+    0%{
+        transform: translate(0px,0px);
+    }
+    /* 2nd frame */
+    25%{
+        transform: translate(0px,500px) scale(0);
+        background-color: skyblue;
+    }
+    /* 3rd frame */
+    50%{
+        transform: translate(250px,250px) scale(2);
+        background-color: navy;
+    }
+    /* 4th frame  */
+    75%{
+        transform: translate(500px,500px) scale(0);
+        background-color: yellowgreen;
+    }
+    100%{
+        transform: translate(500px,0px);
+    }
+}

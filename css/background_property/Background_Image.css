@@ -1,0 +1,25 @@
+/* color gradient */
+.color_gradient_containers{
+    width: 100px;
+    height: 100px;
+}
+#linear_gradient_container{
+    background-image: linear-gradient(to left bottom, orange,white,green);
+}
+#radial_gradient_container{
+    background-image: radial-gradient(circle at bottom right ,orange,white,green)
+}
+#conic_gradient_container{
+    background-image: conic-gradient(orange,white,green,yellow,blue,pink,red,black)
+}
+
+/* background images */
+#basketball_image_container{
+    width: 500px;
+    height: 500px;
+    background-color: bisque;
+    background-image: url(../../assets/images/mydp.jpg);
+    background-size: 10%;
+    background-repeat: repeat-y;
+    background-position: center;
+}

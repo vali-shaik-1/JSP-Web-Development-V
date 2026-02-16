@@ -1,0 +1,56 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+#aside_webdevelopment_list{
+    width: 30%;
+    height: 500px;
+    background-color: lightseagreen;
+    overflow: hidden;
+    cursor: pointer;
+    overflow: auto;
+}
+#aside_webdevelopment_list:hover{
+}
+
+#WebDevelopmentList_heading{
+    font-size: 40px;
+    text-align: center;   
+    background-color: black;
+    color: chartreuse;
+    position: sticky;
+    top:0px;
+}
+#webdevlopment_list{
+    font-size: 25px;
+    margin-left:80px;
+    list-style-type: none;
+}
+.webdevlopment_list_items::marker{
+    content: "➡️";
+}
+#html_list,#css_list{
+    margin-left:20px;
+    font-size: 20px;
+    list-style-type: none;
+}
+.html_list_items::marker{
+    content: "📄";
+}
+.css_list_items::marker{
+    content: "🎨";
+}
+#aside_webdevelopment_list::-webkit-scrollbar{
+    width: 10px;
+    background-color: lightpink;
+}
+#aside_webdevelopment_list::-webkit-scrollbar-thumb{
+    height: 1px;
+    /* background-color: navy; */
+    border:6px solid green;
+    border-radius: 50px;
+}
+#aside_webdevelopment_list::-webkit-scrollbar-button{
+    height: 20px;
+    background-color: red;
+}

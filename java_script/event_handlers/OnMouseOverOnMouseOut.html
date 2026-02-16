@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OnMouseOverOnMouseOut</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="OnMouseOverOnMouseOut.js" defer></script>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+            font-family: ProductSans;
+        }
+        @font-face {
+            font-family: ProductSans;
+            src: url(../../assets/fonts/Product_Sans_Regular.ttf);
+        }
+        body{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        #hover_statement,#down_arrow{
+            font-size: 4vw;
+            color: navy;
+        }
+        #image_container{
+            height: 20vw;
+            width: 70vh;
+            border-radius: 70px;
+            background-color: gray;
+            cursor: pointer;
+            background-size: 100% 100%;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="hover_statement">HowerDown</h1>
+    <br>
+    <i class="fa-solid fa-arrow-down fa-bounce" id="down_arrow"></i>
+    <div id="image_container" onmouseover="toChangeImage()" onmouseout="toChangeImage()"></div>
+</body>
+</html>

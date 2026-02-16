@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OninputEventHandlers</title>
+    <script src="Oninput.js" defer></script>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+            font-family: ProductSans;
+        }
+        @font-face {
+            font-family: ProductSans;
+            src: url(../../assets/fonts/Product_Sans_Regular.ttf);
+        }
+        body{
+            padding: 20px;
+        }
+        #password_inputbox{
+            font-size: 2vw;
+            font-weight: bold;
+            outline: none;
+            border: none;
+            border-radius: 15px;
+            background-color: lightblue;
+            color: darkblue;
+            padding: 1vw;
+        }
+        #password_inputbox::placeholder{
+            color: darkblue;
+        }
+        #validation_statement{
+            font-size: 1.5vw;
+        }
+    </style>
+</head>
+<body>
+    <input type="password" id="password_inputbox" placeholder="Password" oninput="tovalidatePasswordLength()">
+    <br>
+    <span id="validation_statement"></span>
+    
+</body>
+</html>

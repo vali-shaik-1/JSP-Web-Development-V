@@ -1,0 +1,63 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: ProductSans;
+}
+@font-face {
+    font-family: ProductSans;
+    src: url(../../assets/fonts/Product_Sans_Regular.ttf);
+}
+body{
+    font-size: 54px;
+}
+#web_development_container{
+    width: 50%;
+    background-color: black;
+    color: chartreuse;
+    display: inline;
+}
+#web_development_heading{
+    width: 40%;
+    background-color:limegreen;
+    color: aliceblue;
+    display: inline;
+}
+#web_development_paragraph{
+    background-color: darkslateblue;
+    color: yellow;
+    display: inline;
+}
+#quotes{
+    width: 50%;
+    background-color: aquamarine;
+    display: block;
+}
+#underlined_text{
+    width: 50%;
+    background-color: lightgrey;
+    display: block;
+}
+#italics_text{
+    width: 50%;
+    background-color: skyblue;
+    display: inline-block;
+}
+#hover_me_button{
+    font-size: 40px;
+    margin: 10px 0px 0px 10px;
+    padding: 1%;
+    outline: none;
+    border: none;
+    background-color: bisque;
+    color: darkblue;
+    border-radius: 30px;
+    cursor: pointer;
+}
+#earth_image{
+    width: 250px;
+    margin: 10px 0px 0px 10px;
+    display: none;
+}
+#hover_me_button:hover~#earth_image{
+    display: inline-block;
+}

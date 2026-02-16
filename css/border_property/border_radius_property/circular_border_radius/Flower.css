@@ -1,0 +1,29 @@
+#flower_container{
+    width: 710px;
+    height: 710px;
+    background-color: none;
+}
+.flower_petals{
+    width: 50%;
+    height: 50%;
+    float: left;
+}
+#red_flower_container{
+    background-color: red;
+}
+#dark_blue_flower_container{
+    background-color: darkblue;
+}
+#green_flower_container{
+    background-color: green;
+}
+#orange_flower_container{
+    background-color: orange;
+}    
+#orange_flower_container,#red_flower_container{
+    border-radius: 0% 50%;
+}
+#green_flower_container,#dark_blue_flower_container{
+    border-radius: 50% 0%;
+}
+

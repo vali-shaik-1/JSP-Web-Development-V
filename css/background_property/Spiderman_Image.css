@@ -1,0 +1,7 @@
+#spiderman_image_container{
+    width: 600px;
+    height: 600px;
+    background-image: linear-gradient(to top left,red,transparent,red),radial-gradient(transparent 20%,blue), url(../../assets/images/Spiderman_image.png);
+    background-size: 100%;
+    background-position: center;
+}

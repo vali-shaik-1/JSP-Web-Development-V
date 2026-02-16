@@ -1,0 +1,152 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+@font-face {
+    font-family: ProductSans;
+    src: url(../../assets/fonts/Product_Sans_Bold.ttf);
+}
+body{
+    height: 720px;
+    background-color: black;
+}
+#google_doodle_container{
+    width: fit-content;
+    font-family: ProductSans;
+    position: relative;
+    top: 200px;
+    left: 33%;
+}
+.goole_doodles{
+    font-size: 150px;
+    float: left;
+    animation-iteration-count: infinite;
+}
+.blue_letters{
+    color: blue;
+}
+.red_letters{
+    color: red;
+}
+#second_o_letter{
+    color: orange;
+}
+#first_l_letter{
+    color: green;
+}
+#first_g_letter{
+    animation-name: toAnimateGLetter;
+    animation-duration: 5000ms;
+}
+#first_o_letter{
+    animation-name: toAnimateOLetter;
+    animation-duration: 5000ms;
+}
+#second_o_letter{
+    animation-name: toAnimateOOLetter;
+    animation-duration: 5000ms;
+}
+#second_g_letter{
+    animation-name: toAnimateGGLetter;
+    animation-duration: 5000ms;
+}
+#first_l_letter{
+    animation-name: toAnimateLLetter;
+    animation-duration: 5000ms;   
+}
+#first_e_letter{
+    animation-name: toAnimateELetter;
+    animation-duration: 5000ms;   
+}
+
+/* animation logics */
+@keyframes toAnimateGLetter{
+    from{
+        transform: rotateY(-180deg);
+    }
+    50%{
+        transform: translateY(-200px);
+    }
+    75%
+    {
+        transform: rotateY(180deg);
+    }
+    to{
+        transform: translateY(180px);
+    }
+}
+@keyframes toAnimateOLetter{
+    from{
+        transform: rotateY(180deg);
+    }
+    50%{
+        transform: translateY(200px);
+    }
+    75%
+    {
+        transform: rotateY(10deg);
+    }
+    to{
+        transform: translateY(-180px);
+    }
+}
+@keyframes toAnimateOOLetter{
+    from{
+        transform: rotateX(180deg);
+    }
+    50%{
+        transform: rotateX(0deg);
+    }
+    75%
+    {
+        transform: rotateY(10deg);
+    }
+    to{
+        transform: rotateY(0deg);
+    }
+}
+@keyframes toAnimateGGLetter{
+    from{
+        transform: rotateX(180deg);
+    }
+    50%{
+        transform: rotateX(0deg);
+    }
+    75%
+    {
+        transform: rotateY(10deg);
+    }
+    to{
+        transform: rotateY(0deg);
+    }
+}
+@keyframes toAnimateLLetter{
+    from{
+        transform: rotateX(-180deg);
+    }
+    50%{
+        transform: rotateX(0deg);
+    }
+    75%
+    {
+        transform: rotateY(-200deg);
+    }
+    to{
+        transform: rotateX(360deg);
+    }
+}
+@keyframes toAnimateELetter{
+    from{
+        transform: rotateX(-180deg);
+    }
+    50%{
+        transform: rotateX(0deg);
+    }
+    75%
+    {
+        transform: rotateY(-200deg);
+    }
+    to{
+        transform: rotateX(360deg);
+    }
+}

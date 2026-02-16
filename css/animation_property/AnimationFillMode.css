@@ -1,0 +1,38 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+body{
+    height: 720px;
+    background-color: wheat;
+}
+#green_color_container{
+    width: 200px;
+    height: 200px;
+    background-color: green;
+    position: absolute;
+    top: 250px;
+    left: 640px;
+    cursor: pointer;
+}
+#green_color_container:hover{
+    animation-name: toAnimateGrayColorContainer;
+    animation-duration: 5000ms;
+    animation-delay: 3s;
+    animation-fill-mode: normal;
+    /* animation-fill-mode: forwards; */
+    /* animation-fill-mode: backwards; */
+    /* animation-fill-mode:both; */
+    /* animation-fill-mode: none; */
+
+}
+/* animation logics */
+@keyframes toAnimateGrayColorContainer{
+    from{
+        background-color: red;
+        border-radius: 50%;
+    }
+    to{
+        background-color: blue;
+    }
+}

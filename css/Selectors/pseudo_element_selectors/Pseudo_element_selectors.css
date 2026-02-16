@@ -1,0 +1,180 @@
+/* selector:pseudo-class-selector{
+     property:value;
+}     
+*/
+/* selector::pseudo-element-selector{
+     property:value;
+}     
+*/
+*{
+    font-size: ProductSans;
+}
+
+@font-face{
+    font-family: ProductSans;
+    src: url(../../../assets/fonts/Product_Sans_Regular.ttf);
+}
+
+.inputboxes{
+    font-size: 40px;
+    outline: none;
+    border: 4px solid darkblue;
+    color: royalblue;
+}
+.inputboxes::placeholder{
+    color: darkblue;
+}
+.headings{
+    font-size: 40px;
+    cursor: pointer;
+}
+#webdev_heading::before{
+    content: "Web";
+    color: red;
+}
+#sql_heading:hover::after{
+    content: "Language";
+    color: blue;
+}
+#webdev_paragraph{
+    font-size: 30px;
+}
+#webdev_paragraph::first-letter{
+    font-size: 60px;
+    color: red;
+}
+#webdev_paragraph::first-line{
+    color: blue;
+}
+#webdev_paragraph::selection{
+    color: orangered;
+    background-color: greenyellow;
+}
+
+#fullstackdevelopment_heading{
+    font-size: 50px;
+}
+#fullstackdevelopment_list{
+    font-size: 40px;
+    list-style-type: upper-alpha;
+}
+.fullstackdevelopment_list_items::marker{
+    color: red;
+}
+.jspiders_list_items::marker{
+    color: violet;
+}
+.pyspiders_list_items::marker{
+    color: blue;
+}
+
+#jspiders_list{
+    list-style: lower-alpha;
+}
+
+#snacklist_heading{
+    font-size: 50px;
+}
+.snacklist_items{
+    font-size: 40px;
+    list-style: none;
+}
+#popcorn_list_item::marker{
+    content: "🍿";
+}
+#burger_list_item::marker{
+    content: "🍔";
+}
+#pizza_list_item::marker{
+    content: "🍕";
+}
+#french_fries_list_item::marker{
+    content: "🍟";
+}
+#beermug_list_item::marker{
+    content: "🍺";
+}
+#icecream_list_item::marker{
+    content: "🍦";
+}
+
+/*  Space Scroll Bar */
+/*  
+body::-webkit-scrollbar{
+    width:35px;
+    background-image: url(../../../assets/images/Sun.png);
+    background-size: 100%;
+}
+
+body::-webkit-scrollbar-thumb{
+    background-image: url(../../../assets/images/Earth.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+body::-webkit-scrollbar-button{
+    height: 40px;
+    background-image: url(../../../assets/images/mydp.ico);
+    background-size: 100%;
+} */
+
+/* Professional Scroll Bar */
+
+body::-webkit-scrollbar{
+    width: 20px;
+    background-color: rgb(235, 235, 235);
+}
+body::-webkit-scrollbar-thumb{
+    /* background-color: aqua; */
+    border: 2px solid gray;
+    border-radius: 20%;
+    cursor:grab;
+}
+body::-webkit-scrollbar-button{
+    height: 20px;
+    background-color: black;
+}
+body::-webkit-scrollbar-button:active{
+    background-color: red;
+}
+body::-webkit-scrollbar-thumb:hover{
+    background-color: gray;
+}
+#slider_inputfield{
+    width: 25%;
+    -webkit-appearance: none;
+    /* background-color: blue; */
+}
+#slider_inputfield::-webkit-slider-runnable-track{
+    height: 20px;
+    background-color:royalblue;
+    border-radius: 30px;
+    -webkit-appearance: none;
+}
+#slider_inputfield::-webkit-slider-thumb{
+    width: 20px;
+    height: 100%;
+    background-color: white;
+    border-radius: 30px;
+    cursor: pointer;
+    -webkit-appearance: none;
+}
+#slider_inputfield::-webkit-slider-thumb:hover{
+    background-color: lightgreen;
+}
+
+#upload_file_inputfeild{
+    font-size: 25px;
+    color: royalblue;
+    margin-top: 20px;
+}
+#upload_file_inputfeild::-webkit-file-upload-button{
+    color: white;
+    background-color: black;
+    border: none;
+    border-radius: 30px;
+    outline: none;
+    cursor: pointer;   
+}
+#upload_file_inputfeild::-webkit-file-upload-button:active{
+    color: orange;
+}

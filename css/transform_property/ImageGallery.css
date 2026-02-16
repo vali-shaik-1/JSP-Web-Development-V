@@ -1,0 +1,59 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+@font-face {
+    font-family: ProductSans;
+    src: url(../../assets/fonts/Product_Sans_Regular.ttf);
+}
+body{
+    background-color: black;
+}
+#image_gallery_heading{
+    width: fit-content;
+    font-family: ProductSans;
+    font-size: 100px;
+    margin: 1px auto;
+    color: darkmagenta;
+}
+#images_container{
+    width: fit-content;
+    margin: 400px 0px 0px 400px;
+}
+.images{
+ width: 200px;
+ height: 200px;
+ border-radius: 70px;
+ margin-left: -100px;
+ transform: skew(-30deg);
+ cursor: pointer;
+}
+#images_container:hover>.images{
+    transition: all 1s;
+}
+#charminar_image:hover{
+    transform: skew(0deg,0deg) translate(370px,-300px)  scale(2.5, 1.5) rotate(360deg);
+    box-shadow: 00px 0px 20px lightsalmon,0px 0px 40px lightsalmon,0px 0px 60px lightsalmon;
+}
+#golconda_fort:hover{
+    transform: skew(0deg,0deg) translate(270px,-300px)  scale(2.5, 1.5) rotate(360deg);
+}
+#cable_bridge:hover{
+    transform: skew(0deg,0deg) translate(170px,-300px)  scale(2.5,1.5) rotate(360deg);
+    box-shadow: 00px 0px 20px darkslateblue,0px 0px 40px darkslateblue,0px 0px 60px darkslateblue;
+}
+#fire_work:hover{
+    transform: skew(0deg,0deg) translate(70px,-300px)  scale(2.5,1.5) rotate(360deg);
+    box-shadow: 00px 0px 20px darkorange,0px 0px 40px darkorange,0px 0px 60px darkorange;
+}
+#beach_image:hover{
+    transform: skew(0deg,0deg) translate(-40px,-300px)  scale(2.5,1.5) rotate(360deg);
+    box-shadow: 0px 0px 20px skyblue,0px 0px 40px skyblue,0px 0px 60px skyblue;
+}
+#taj_mahal_image:hover{
+    transform: skew(0deg,0deg) translate(-140px,-300px)  scale(2.5,1.5) rotate(360deg);
+    box-shadow: 00px 0px 20px darkturquoise,0px 0px 40px darkturquoise,0px 0px 60px darkturquoise;
+}
+#skull_image:hover{
+    transform: skew(0deg,0deg) translate(-240px,-300px)  scale(2.5,1.5) rotate(360deg);
+}

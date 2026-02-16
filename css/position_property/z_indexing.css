@@ -1,0 +1,27 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+.blocks{
+    width: 200px;
+    height: 200px;
+    position: absolute;
+}
+#red_block{
+    background-color: red;
+    top: 20px;
+    left: 20px;
+    z-index: 10;
+}
+#blue_block{
+    background-color: blue;
+    top: 60px;
+    left: 60px;
+    z-index: 9;
+}
+#black_block{
+    background-color: black;
+    top: 100px;
+    left: 100px;
+    z-index: 8;
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EmployeeDetails</title>
+    <script src="EmployeeDetails.js" defer></script>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+        #employee_table{
+            margin: 225px auto;
+        }
+        
+        #employee_details_table_caption{
+            font-size: 3em;
+            color: white;
+            background-color: chocolate;
+        }
+        .odd_rows{
+            background-color: lightgray;
+        }
+        .even_rows{
+            background-color: lightcyan;
+        }
+    </style>
+</head>
+<body>
+    <table id="employee_table">
+        <caption id="employee_details_table_caption">Employee Details <Table></Table></caption>
+        <tbody id="employee_table_body">
+            <tr class="odd_rows">
+                <td>Name</td>
+                <td id="employee_name_cell">Yaswanth</td>
+            </tr>
+            <tr class="even_rows">
+                <td>Designation</td>
+                <td id="employee_designation_cell">Trainer</td>
+            </tr>
+            <tr class="odd_rows">
+                <td>Age</td>
+                <td id="employee_age_cell">27</td>
+            </tr>
+            <tr class="even_rows">
+                <td>Salary</td>
+                <td id="employee_salary_cell">10LPA</td>
+            </tr>
+            <tr class="odd_rows">
+                <td>Domain</td>
+                <td id="employee_domain_cell">Web Development</td>
+            </tr>
+            <tr class="even_rows">
+                <td>Years Of Experience</td>
+                <td id="employee_yoe_cell">5</td>
+            </tr>
+            <tr class="odd_rows">
+                <td>Skill Set</td>
+                <td id="employee_skillset_cell">HTML | CSS | JavaScript | Core Java</td>
+            </tr>
+        </tbody>
+    </table>
+    
+</body>
+</html>

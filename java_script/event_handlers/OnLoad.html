@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OnLoadEventHandler</title>
+    <script src="OnLoad.js" defer></script>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+            font-family: ProductSans;
+        }
+        @font-face {
+            font-family: ProductSans;
+            src: url(../../assets/fonts/Product_Sans_Regular.ttf);
+        }
+        #web_dev_heading{
+            font-size: 5vw;
+            text-align: center;
+            position: relative;
+            transition: left 500ms ease-in-out;
+            left: -50vw;
+        }
+
+    </style>
+</head>
+<body onload="toAnimateWebDevelopmentHeading()">
+    <h1 id="web_dev_heading">WebDevelopment.</h1>
+</body>
+</html>

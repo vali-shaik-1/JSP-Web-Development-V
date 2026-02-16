@@ -1,0 +1,59 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    background-color:navajowhite;
+}
+@font-face{
+    font-family: ProductSans;
+    src: url(../../assets/fonts/Product_Sans_Regular.ttf);
+}
+#image_slide_show_heading{
+    font-family: ProductSans;
+    font-size: 50px;
+    text-align: center;
+    margin: 20px 0px 50px 0px;
+}
+#images_container{
+    width: 800px;
+    height: 400px;
+    /* background-color: darkblue; */
+    margin: 0px auto;
+    background-image: url(../../assets/images/Paraschute_Image.jpg);
+    border-radius: 100px;
+    background-size: 100% 100%;
+    cursor: pointer;
+}
+#images_container:hover{
+    animation-name:toAnimateImagesContainer;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+}
+
+/* animation logics */
+@keyframes toAnimateImagesContainer{
+    /* first frame */
+    10%{
+        background-image: url(../../assets/images/Beach_Image.jpg);
+    }
+    /* second frame */
+    20%{
+        background-image: url(../../assets/images/Flower_Bird_Image.jpg);
+    }
+    /* first frame */
+    40%{
+        background-image: url(../../assets/images/Tree_Sun_Image.jpg);
+    }
+    /* first frame */
+    60%{
+        background-image: url(../../assets/images/FireWork_Image.jpg);
+    }
+    /* first frame */
+    80%{
+        background-image: url(../../assets/images/TajMahal_Image.jpg);
+    }
+    /* first frame */
+    90%{
+        background-image: url(../../assets/images/Skull_Image.jpg);
+    }
+
+}

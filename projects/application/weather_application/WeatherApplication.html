@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherApplication</title>
+    <link rel="stylesheet" href="WeatherApplication.css">
+    <link rel="shortcut icon" href="../../../assets/images/CSS_Icon1.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+    <script src="WeatherApplication.js" defer></script>
+</head>
+<body>
+    <!-- weather-report-container -->
+    <div id="weather_report_container">
+        <!-- weather-report-search-container -->
+        <div id="weather_report_search_container">
+            <input type="text" name="Search" id="search_input_box" placeholder="Search City">
+            <span id="search_icon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </span>
+        </div>
+        <!-- weather-report-city-container -->
+        <div id="weather_city_container">
+            <span id="location_icon">
+                <i class="fa-solid fa-location-dot"></i>
+            </span>
+            <h1 id="city_name"></h1>
+        </div>
+        <!-- weather-report-temperature-container -->
+        <div id="weather_temparture_container">
+            <img src="" alt="" id="weather_condition_image">
+            <h1 id="weather_condition"></h1>
+            <h1 id="temperature_value">
+                <span id="degree_value"><sup>o</sup>C</span>
+            </h1>
+        </div>
+        <!-- weather-report-parameter-container -->
+        <div id="weather_parameter_container">
+            <!-- weather-report-humidity-parameter-container -->
+            <div id="humidity_container" class="weather_parameters">
+                <span id="humidity_icon" class="weather_parameters_icons">
+                    <i class="fa-solid fa-droplet"></i>
+                </span>
+                <h1 id="humity_heading">Humidty</h1>
+                <h1 id="humidity_value">%</h1>
+            </div>
+            <!-- weather-report-wind-parameter-container -->
+            <div id="wind_container" class="weather_parameters">
+                <span id="wind_icon" class="weather_parameters_icons">
+                    <i class="fa-solid fa-wind"></i>       
+                </span>
+                <h1 id="windStatus_heading">WindSpeed</h1>
+                <h1 id="wind_status_value">kmph</h1>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,39 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+#container{
+    width: 210.5vh;
+    height: 47.5vw;
+    background-color: lightblue;
+    display: flex;
+    flex-direction: row;
+    column-gap: 10%;
+    justify-content: space-evenly;
+}
+.container_items{
+    width: 25%;
+    height: 35%;
+    background-color: lightgreen;
+    border-radius: 100%;
+    text-align: center;
+    font-size: 10.6em;
+    cursor: pointer;
+}
+#earth_image{
+    width: 30%;
+    height: 50%;
+    position: relative;
+    top: 35%;
+    left: -35%;
+    transition: transform 500ms;
+}
+#hover_x:hover~#earth_image{
+    transform: rotateX(360deg);
+}
+#hover_y:hover~#earth_image{
+    transform: rotateY(360deg);
+}
+#hover_z:hover~#earth_image{
+    transform: rotate(360deg);
+}

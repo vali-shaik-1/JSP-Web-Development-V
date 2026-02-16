@@ -1,0 +1,71 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+.images{
+    width: 300px;
+    cursor: pointer;
+}
+.images:hover{
+    filter: blur(10px);
+    filter: brightness(200%);
+    filter: contrast(50%);
+    filter: grayscale(100%);
+    filter: hue-rotate(40deg);
+    filter: invert(100%);
+    filter: none;
+    filter: opacity(20%);
+    filter: saturate(0%);
+    filter: grayscale(100%);
+    filter: sepia(100%);
+}
+#earth_iamge:hover{
+    filter: drop-shadow(0px 0px 10px skyblue) drop-shadow(0px 0px 20px skyblue) drop-shadow(0px 0px 30px skyblue) drop-shadow(0px 0px 40px skyblue) drop-shadow(0px 0px 50px skyblue);
+    
+}
+#sun_iamge:hover{
+    filter: drop-shadow(0px 0px 10px yellow) drop-shadow(0px 0px 20px yellow) drop-shadow(0px 0px 30px yellow) drop-shadow(0px 0px 40px yellow) drop-shadow(0px 0px 50px yellow);
+}
+#taj_mahal_image{
+    width: 700px;
+    border-radius: 20px;
+    animation: toAnimateTajMahal 3s linear infinite alternate both;
+}
+
+/* animation logics */
+@keyframes toAnimateTajMahal{
+    from{
+        filter: hue-rotate(30deg);
+    }
+    10%{
+        filter: hue-rotate(60deg);
+    }
+    20%{
+        filter: hue-rotate(120deg);
+    }
+    30%{
+        filter: hue-rotate(150deg);
+    }
+    40%{
+        filter: hue-rotate(180deg);
+    }
+    50%{
+        filter: hue-rotate(210deg);
+    }
+    60%{
+        filter: hue-rotate(240deg);
+    }
+    70%{
+        filter: hue-rotate(270deg);
+    }
+    80%{
+        filter: hue-rotate(300deg);
+    }
+    90%{
+        filter: hue-rotate(330deg);
+    }
+    to{
+        filter: hue-rotate(350deg);
+        filter: invert(100%);
+    }
+}

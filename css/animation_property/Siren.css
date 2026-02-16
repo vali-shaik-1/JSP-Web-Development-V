@@ -1,0 +1,56 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+body{
+    /* background colors :: midnight blue, */
+    background-color:#0d1117;
+}
+#syren_container{
+    width: 500px;
+    height: 100px;
+    margin: 250px auto;
+}
+.syrens{
+    width: 50%;
+    height: 100%;
+    float: left;
+    animation-duration: 500ms;
+    animation-iteration-count: infinite;
+    animation-timing-function:linear;
+}
+#blue_color_syren_container{
+    background-color: blue;
+    border-top-left-radius: 70px;
+    animation-name: blueSyren_light;
+}
+#red_color_syren_container{
+    background-color: red;
+    border-top-right-radius: 70px;
+    animation-name: redSyren_light;
+}
+
+@keyframes blueSyren_light{
+    /* key frames */
+
+    /* 1st frame */
+    from{
+        background-color: blue;
+        box-shadow: 0px 0px 20px blue,0px 0px 40px blue,0px 0px 60px blue,0px 0px 80px blue,0px 0px 100px blue,0px 0px 120px blue,0px 0px 140px blue;
+    }
+    to{
+        background-color: transparent;
+    }
+}
+@keyframes redSyren_light{
+    /* key frames */
+    
+    /* 1st frame */
+    from{
+        background-color: transparent;
+    }
+    to{
+        background-color: red;
+        box-shadow: 0px 0px 20px red,0px 0px 40px red,0px 0px 60px red,0px 0px 80px red,0px 0px 100px red,0px 0px 120px red,0px 0px 140px red;
+    }
+}

@@ -1,0 +1,37 @@
+@font-face{
+    font-family: ProductSans;
+    src: url(../../../assets/fonts/Product_Sans_Regular.ttf);
+}
+
+#dummy_division{
+    height: 250px;
+    width: 100%;
+}
+
+.google_doodle_container{
+    width: fit-content;
+    height: 85px;
+}
+.google_doodle{
+    float: left;
+    font-size: 100px;
+    font-family: ProductSans;
+}
+
+
+.text_royalblue{
+    color: royalblue;
+}
+.text_red{
+    color: red;
+}
+#o_letter{
+    color: orange;
+}
+#l_letter{
+    color: green;
+}
+
+.marquee_conatainer{
+    height: 200px;
+}

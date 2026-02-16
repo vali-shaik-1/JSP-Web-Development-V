@@ -1,0 +1,68 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: ProductSans;
+    src: url(../../assets/fonts/Product_Sans_Regular.ttf);
+}
+body{
+    height: 100vh;
+    width: 100vw;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#explore_button{
+    height: 45vh;
+    width: 50vw;
+    background-color: greenyellow;
+    outline: none;
+    border: none;
+    border-radius: 15vw;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    transition: transform 3s;
+}
+#explore_content{
+    font-family: ProductSans;
+    font-size: 10em;
+    font-weight: bold;
+}
+#compass_container{
+    width: 15vw;
+    height: 15vw;
+    background-color: black;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 1s;
+}
+#compass_needle{
+    width: 7vw;
+    height: 7vw;
+    background-color: greenyellow;
+    transform: skew(-30deg);
+    
+}
+#compass_supporter{
+    width: 3vw;
+    height: 3vw;
+    background-color: black;
+    border-radius: 50%;
+    position: absolute;
+}
+#explore_button:hover #compass_container{
+    transform: rotate(-270deg);
+    box-shadow: 0vw 0vw 1vw maroon,0vw 0vw 2vw maroon,0vw 0vw 3vw maroon;
+}
+
+#explore_button:active{
+    transform: scale(0.5);
+    box-shadow: 0vw 0vw 1vw green,0vw 0vw 2vw green,0vw 0vw 3vw green;
+}

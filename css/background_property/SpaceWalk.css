@@ -1,0 +1,28 @@
+body{
+    height: 8000px;
+    background-image: url(../../assets/images/Sun.png),url(../../assets/images/Earth.png),url(../../assets/images/Space.png);
+    background-size: 40% ,25%, 50%;
+    background-repeat: no-repeat,no-repeat,repeat;
+    background-position: -850px -750px,bottom left;
+    background-attachment: fixed,scroll,scroll;
+}
+#rocket_marquee{
+    height: 8000px;
+    width: 20%;
+    float: right;
+}
+#rocket_image{
+    width: 100%;
+}
+#parent_astronaut_marquee{
+    width: 80%;
+
+}
+#child_astronaut_marquee{
+    height: 8000px;
+}
+
+#astronaut_image{
+    width: 500px;
+
+}

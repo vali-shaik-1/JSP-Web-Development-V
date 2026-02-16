@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+    <h1>Registration Form</h1>
+    <form action="">
+        <input type="text" name="FirstName" id="first_name_inputbox" placeholder="First Name" autofocus required>  <sup style="color: red;">*</sup>
+        <br>
+        <input type="text" name="LastName" id="last_name_inputbox" placeholder="Last Name">  <sup style="color: red;">*</sup>
+        <br>
+        <input type="email" name="EmaiUsername" id="email_user_name_inputbox" placeholder="EmaiUsername"> <sup style="color: red;">*</sup>
+        <br>
+        <input type="number" name="Aadhar_number" id="aadhar_number_inputbox" placeholder="Aadhar Number" value="1234567890" readonly> <sup style="color: red;">*</sup>
+        <br>
+        <input type="text" name="PAN_number" id="pan_number_inputbox" placeholder="PAN Number" value="VV14AA04L" readonly>
+        <br>
+        <input type="text" name="" id="" style="width: 10px;" minlength="1" maxlength="1">
+        <input type="text" name="" id="" style="width: 10px;" minlength="1" maxlength="1">
+        <input type="text" name="" id="" style="width: 10px;" minlength="1" maxlength="1">
+        <input type="text" name="" id="" style="width: 10px;" minlength="1" maxlength="1">
+        <input type="text" name="" id="" style="width: 10px;" minlength="1" maxlength="1">
+        <input type="text" name="" id="" style="width: 10px;" minlength="1" maxlength="1">
+        <input type="button" value="Validate OTP" disabled>
+        <br>
+        <input type="number" name="Age" id="age_inputbox" min="18">
+        <br>
+        <input type="time" name="Time" id="time_picker" min="08:00" max="18:30">
+        <br>
+        <input type="date" name="Date" id="date_picker" min="2025-06-23" max="2025-06-30">
+        <br> <br>
+        <!-- drop down list -->
+        <select name="city" id="city_dropdownlist">
+        <option value="">SELECT CITY</option>
+         <optgroup label="TELANGANA">
+            <option value="">Hyderabad</option>
+            <option value="">WARANGAL</option>
+         </optgroup>    
+        <optgroup label="ANDHRA PRADESH">
+            <option value="">VISAKAPATNAM</option>
+            <option value="">VIJAYAWADA</option>
+        </OPTgroup>
+        <OPtgroup label="KARNATAKA">
+            <option value="">BENGALURU</option>
+             <option value="">MYUSURU</option>
+        </OPtgroup>
+        </select>
+        <br>
+        <input type="text" name="city" id="city_inputbox" list="city_datalist" placeholder="City">
+        <!--City data list  -->
+         <datalist id="city_datalist">
+            <option >PUNE</option>
+            <option >MUMBAI</option>
+            <option >PANAJI</option>
+            <option >CHENNAI</option>
+            <option >KANYAKUMARI</option>
+         </datalist>
+         <br>
+         <input type="text" name="Course" id="course_inputbox" placeholder="Course" list="course_datalist" >
+        <!-- Course data list  -->
+         <datalist id="course_datalist">
+            <option >CORE JAVA</option>
+            <option >ADVANCED JAVA</option>
+            <option >WEB TECHNOLOGIES</option>
+            <option >DATABASE</option>
+            <option >Others</option>
+         </datalist>
+
+        <ol>
+            <li></li>
+        </ol>
+        <ul>
+            <li></li>
+
+         <br><br>
+        <input type="submit" value="Create Account">
+    </form>
+</body>
+</html>

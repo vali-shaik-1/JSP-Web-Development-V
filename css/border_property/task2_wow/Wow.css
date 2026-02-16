@@ -1,0 +1,41 @@
+#wow_table{
+    border-collapse: collapse;
+    font-size: 200px;
+}
+/* #top_w{
+    border-top: 10px solid blue;   
+    border-left: 10px solid blue;
+    border-right: 10px solid blue;
+}
+#right_w{
+    border-top: 10px solid blue;
+    border-right: 10px solid blue;
+    border-bottom: 10px solid blue;
+}
+#bottom_w{
+    border-bottom: 10px solid blue;
+    border-left: 10px solid blue;
+    border-right: 10px solid blue;
+}
+#left_w{
+    border-top: 10px solid blue;
+    border-left: 10px solid blue;
+    border-bottom: 10px solid blue;
+} */
+
+#top_w,#left_w,#right_w
+{
+    border-top: 10px solid blue;
+}
+#bottom_w,#top_w,#right_w
+{
+    border-right: 10px solid blue;
+}
+#bottom_w,#left_w,#right_w
+{
+    border-bottom: 10px solid blue;
+}
+#bottom_w,#left_w,#top_w
+{
+    border-left: 10px solid blue;
+}

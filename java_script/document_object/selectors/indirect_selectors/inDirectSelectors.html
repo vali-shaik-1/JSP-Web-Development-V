@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>inDirectSelectors</title>
+    <script src="inDirectSelectors.js" defer></script>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+        }
+        .course_headings{
+            font-size: 5em;
+        }
+        .payment_button{
+            outline: none;
+            border: none;
+            background-color: gray;
+            color: white;
+            font-size: 2em;
+            padding: 2vh;
+            border-radius: 2vw;
+            margin-top: 2vh;
+        }
+        #radio_buttons_container{
+            font-size: 2em;
+            padding: 2vh;
+        }
+        input[type="radio"]{
+            width: 20px;
+            height: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="java_heading" class="course_headings">Java</h1>
+    <h1 id="python_heading" class="course_headings">Python</h1>
+    <h1 id="web_heading" class="course_headings">WebDevelopment</h1>
+
+    <div id="payment_buttons_container">
+        <button class="payment_button" id="pay_now_button">PayNow</button>
+        <button class="payment_button" id="pay_later_button">PayLater</button>
+    </div>
+
+    <div id="radio_buttons_container">
+        <label for=""><strong>Gender</strong></label>
+        <input type="radio" name="Gender" id="male_radio_button" class="radio_buttons">Male
+        <input type="radio" name="Gender" id="female_radio_button" class="radio_buttons">Female
+        <input type="radio" name="Gender" id="other_radio_button" class="radio_buttons"> Other
+    </div>
+</body>
+</html>

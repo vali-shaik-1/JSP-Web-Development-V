@@ -1,0 +1,71 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+#blocks_container{
+    width: 300px;
+    height: 100px;
+    /* background-color: gray; */
+    margin: 250px auto;
+    border-bottom: 10px solid darkblue;
+    padding-bottom: 10px;
+    cursor: pointer;
+}
+.blocks{
+    width: 100px;
+    height: 100px;
+    float: left;
+}
+#red_block{
+    background-color: red;
+}
+#blue_block{
+    background-color: royalblue;
+}
+#green_block{
+    background-color: green;
+}
+/* Rotate function */
+#blocks_container:hover>#red_block{
+    transform: rotateX(144deg);
+}
+#blocks_container:hover>#blue_block{
+    transform: rotateY(244deg);
+}
+#blocks_container:hover>#green_block{
+    transform: rotateZ(344deg);
+    transform: rotate(344deg);
+}
+#blocks_container:hover>.blocks{
+    transition: transform 3s linear;
+}
+/* skew functions */
+#blocks_container:hover>#red_block{
+    transform: skewX(360deg);
+}
+#blocks_container:hover>#blue_block{
+    transform: skewY(360deg);
+}
+#blocks_container:hover>#green_block{
+    transform: skew(360deg,360deg);
+}
+/* scale function */
+#blocks_container:hover>#red_block{
+    transform: scaleX(2);
+}
+#blocks_container:hover>#blue_block{
+    transform: scaleY(2);
+}
+#blocks_container:hover>#green_block{
+    transform: scale(2,3);
+}
+/* translate functions */
+#blocks_container:hover>#red_block{
+    transform: translateX(-50px);
+}
+#blocks_container:hover>#blue_block{
+    transform: translateY(-50px);
+}
+#blocks_container:hover>#green_block{
+    transform: translate(50px,-50px);
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OnKeyDownOnKeyUpEventHandler</title>
+    <script src="OnKeyDownOnKeyUp.js" defer></script>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+        }
+        @font-face {
+            font-family: ProductSans;
+            src: url(../../assets/fonts/Product_Sans_Regular.ttf);
+        }
+        body{
+            height: 100vh;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+        }
+        #score{
+            font-size: 5vw;
+            font-family: ProductSans;
+            font-weight: bold;
+            position: absolute;
+            top: 2.5vw;
+            right: 2.5vw;
+        }
+        #super_mario_image{
+            height: 10vw;
+        }
+        #super_mario_marquee{
+            transition: transform 500ms ease-in-out;
+        }
+    </style>
+</head>
+<body onkeydown="toMakeSuperMarioGoUp()" onkeyup="toMakeSuperGoBack()">
+    <span id="score">Score : 00</span>
+    <marquee behavior="" direction="right" scrollamount="50" id="super_mario_marquee">
+        <img src="../../assets/images/ironman.gif" alt="SuperMarioImage" id="super_mario_image">
+    </marquee>
+    
+</body>
+</html>

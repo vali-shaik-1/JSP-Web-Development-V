@@ -1,0 +1,94 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: ProductSans;
+}
+@font-face {
+    font-family: ProductSans;
+    src: url(../../assets/fonts/Product_Sans_Regular.ttf);
+}
+#webpage_header{
+    height: 720px;
+    background-image: linear-gradient(lightblue,skyblue,lightpink,pink);
+    position: relative;
+}
+#webdevelopment_heading{
+    font-size: 170px;
+    position: relative;
+    top: 35%;
+    text-align: center;
+}
+#explore_button{
+    font-size: 50px;
+    outline: none;
+    border: none;
+    padding: 1% 2%;
+    border-radius: 50px;
+    position: absolute;
+    bottom: 15%;
+    left: 40%;
+    color: blue;
+    background-color:white;
+    cursor: pointer;
+    transition: transform 1000ms;
+
+}
+#explore_button:active{
+    transform: scale(-1.90);
+}
+.images_container{
+    height: 725px;
+    background-size: 100%;
+}
+.navigation_bars{
+    height: 50px;
+    background-color: lightblue;
+    font-size: 40px;
+    text-align: center;
+    position: sticky;
+}
+#tajmahal_image_container{
+    background-image: url(../../assets/images/Flower_Bird_Image.jpg);
+}
+#beach_image_container{
+    background-image: url(../../assets/images/Beach_Image.jpg);
+}
+#tree_sun_image_container{
+    background-image: url(../../assets/images/Tree_Sun_Image.jpg);
+}
+#firework_image_container{
+    background-image: url(../../assets/images/Fire_Work_Image1.jpg);
+}
+#tree_moon_image_container{
+    background-image: url(../../assets/images/Tree_Moon_Image.jpg);
+}
+#first_navigation_bar{
+    top: 0px;
+}
+#second_navigation_bar{
+    top: 52px;
+}
+#third_navigation_bar{
+    top: 104px;
+}
+#fourth_navigation_bar{
+    top: 156px;
+}
+#top_icon_button{
+    font-size: 60px;
+    border: none;
+    outline: none;
+    border-radius: 50%;
+    background-color: greenyellow;
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    box-shadow: inset 0px 0px 20px blue;
+    cursor: pointer;
+    transition: transform 1000ms;
+}
+#top_icon_button:active>.fa-solid{
+    color: red;
+    transform: scale(10);
+}
+

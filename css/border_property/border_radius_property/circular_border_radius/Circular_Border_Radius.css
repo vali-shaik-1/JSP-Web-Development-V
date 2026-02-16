@@ -1,0 +1,18 @@
+.border_radius_containers{
+    width: 200px;
+    height: 200px;
+    background-color: lightseagreen;
+    border: 20px solid lightpink;
+    float: left;
+}
+#circular_border_radius_container{
+    /* one value */
+    border-radius: 30%;
+    /* two value */
+    border-radius: 30% 50%;
+    /* four value */
+    border-radius: 30% 50% 60% 70%;
+}
+#square_circle{
+    border-radius: 50%;
+}

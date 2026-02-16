@@ -1,0 +1,43 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    padding: 20px;
+}
+#buttons_container{
+    height: 40vh;
+    width: 40vw;
+    background-color: lightgray;
+    border-radius: 50%;
+    position: relative;
+    left: -10vw;
+    top: -7vw;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    column-gap: 4%;
+}
+.buttons{
+    font-size: 2.5vw;
+    font-weight: bold;
+    padding: 1%;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    position: relative;
+    color: white;
+    top: 1vw;
+    left: -2vw;
+    cursor: pointer;
+}
+#red_button{
+    background-color: red;
+}
+#green_button{
+    background-color: green;
+}
+#darkblue_button{
+    background-color: darkblue;
+}

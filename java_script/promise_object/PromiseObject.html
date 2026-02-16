@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PromiseObject</title>
+    <script src="PromiseObject.js" defer></script>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+            font-family: ProductSans;
+        }
+        @font-face {
+            font-family: ProductSans;
+            src: url(../../assets/fonts/Product_Sans_Regular.ttf);
+        }
+        body{
+            padding: 20px;
+        }
+        .buttons{
+            font-size: 3.2vw;
+            font-weight: bold;
+            outline: none;
+            border: none;
+            padding: 0.75% 1.26%;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: transform 3000ms;
+        }
+        .buttons:active{
+            transform: scale(0.8);
+            background-color: black;
+            color: red;
+        }
+        #operational_status{
+            font-size: 3vw;
+            color: green;
+        }
+    </style>
+</head>
+<body>
+    <button id="fetch_user_data_button" class="buttons">Fetch User Data</button>
+    <button id="ordered_placed_button" class="buttons">Order Placed</button>
+    <h1 id="operational_status"></h1>
+</body>
+</html>

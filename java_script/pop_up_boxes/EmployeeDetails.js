@@ -1,0 +1,7 @@
+document.getElementById("employee_name_cell").innerText=prompt("EnterEmployeeName")
+document.getElementById("employee_designation_cell").innerText=prompt("EnterDesignation")
+document.getElementById("employee_age_cell").innerText=prompt("EnterAge")
+document.getElementById("employee_salary_cell").innerText=prompt("EnterSalary")
+document.getElementById("employee_domain_cell").innerText=prompt("EnterDomain")
+document.getElementById("employee_yoe_cell").innerText=prompt("EnterYOE")
+document.getElementById("employee_skillset_cell").innerText=prompt("EnterSkillSet")

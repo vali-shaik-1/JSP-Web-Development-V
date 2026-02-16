@@ -1,0 +1,35 @@
+@font-face {
+    font-family: ProductSans;
+    src: url(../../../assets/fonts/Product_Sans_Regular.ttf);
+}
+.headings{
+    font-size: 50px;
+    font-family: ProductSans;
+}
+
+#population_heading{
+    font-size: 90px;
+}
+#population_span{
+    color: blue;
+}
+#growth_span{
+    color: red;
+}
+#india_heading,#china_heading,#usa_heading{
+    width: 200px;
+    text-align: center;
+}
+#india_heading{
+    border-right-width: 900px;
+    border-right-style: solid;
+    border-right-color: red;
+    /* shorthand border property  */
+    border-right: 900px solid red;
+}
+#china_heading{
+    border-right: 700px solid orange;
+}
+#usa_heading{
+    border-right: 700px solid green;
+}

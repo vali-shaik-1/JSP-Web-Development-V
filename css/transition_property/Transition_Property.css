@@ -1,0 +1,23 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+#square_container{
+    width: 300px;
+    height: 300px;
+    background-color: aquamarine;
+    border: 40px solid rebeccapurple;
+    cursor: pointer;
+    box-sizing: border-box;
+    /* transition-property: width,height,border,border-radius;
+    transition-duration: 3s,3s,10s,10s; */
+    /* transition: width 5s , height 10s,border 5s,border-radius 4s; */
+    transition: all 6s;
+}
+#square_container:hover{
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    border: 20px solid red;
+}

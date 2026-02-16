@@ -1,0 +1,56 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+#blue_container{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    /* position the elements from its static position */
+    position: relative;
+    /* offset properties */
+    top: 20px;
+    left: 50px;
+}
+#red_container{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    margin-top: 40px;
+    position: relative;
+    
+}
+#yellow_container{
+    width: 50%;
+    height: 50%;
+    background-color: yellow;
+    /* position the elements from its parent position */
+    position:absolute;
+    /* offset properties */
+    bottom: 10px;
+    right: 10px;
+    position:absolute;
+}
+#orange_container{
+    width: 100px;
+    height: 100px;
+    background-color: orange;
+    position: relative;
+    margin-top: 20px;
+}
+#green_container{
+    width: 50%;
+    height: 50%;
+    background-color: green;
+    position: relative;
+    top: 25%;
+    left: 25%;
+}
+#black_container{
+    width: 25%;
+    height: 25%;
+    background-color: black;
+    position:absolute;
+    top: 13%;
+    left: 13%;
+}

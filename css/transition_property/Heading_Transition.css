@@ -1,0 +1,27 @@
+*{
+    padding:0 px;
+    margin: 0 px;
+}
+
+@font-face{
+    font-family: ProductSans;
+    src: url(../../assets/fonts/Product_Sans_Regular.ttf);
+
+}
+#web_development_heading{
+    font-family: ProductSans;
+    font-size: 70px;
+    width: fit-content;
+    margin: 300px auto;
+    background-image: linear-gradient(to left,violet,indigo,blue,green,yellow,orange,red);
+    background-size: 700%;
+    background-clip: text;
+    color: transparent;
+    cursor: pointer;
+}
+#web_development_heading:hover{
+    background-position: right;
+    transition: background-position 3s linear;
+
+    /* transition: property duration timing-function delay */
+}

@@ -1,0 +1,25 @@
+#the_earth_heading_static{
+    width: 400px;
+    height: 500px;
+    border: 10px ridge black;
+    /* width: fit-content; */
+    font-size: 50px;
+    text-align: center;
+    cursor: pointer;
+    background-image: url(../../assets/images/Earth.png);
+    background-size: 90%;
+    background-repeat: no-repeat;
+    background-position: center
+}
+#earth_static_image{
+    width: 200px;
+}
+#dynamic_the_earth_dynamic_content{
+    font-size: 25px;
+    float: left;
+    height: 100%;
+}
+#the_earth_heading_static:hover #dynamic_the_earth_dynamic_content{
+    background-color: aquamarine;
+    background-image: url(../../assets/images/charminar.jpg);
+}

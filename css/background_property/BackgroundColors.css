@@ -1,0 +1,32 @@
+.containers{
+    width: 300px;
+    height: 300px;
+}
+
+#color_container{
+    /* color name  */
+    background-color: blue;
+    background-color: teal;
+
+    /* rgb color value  */
+    background-color: rgb(0, 128, 128);
+
+    /* rgb color value with alpha value  */
+    background-color: rgb(0, 128, 128,0.3);
+
+    /* hexadecimal color value */
+    background-color: #008080;
+
+    /* hexadecimal color value with alpha value */
+    background-color: #008f8f9f;
+    
+    /* hsl color value  */
+    background-color: hsl(180deg, 50%, 65%);
+    
+    /* hsl color value with alpha value */
+    background-color: hsl(180deg, 50%, 55%,0.5);
+}
+#black_container{
+    background-color: #00ff00;
+    background-color: #0f0;    /* #3 decimal hexa value */
+}

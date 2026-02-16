@@ -1,0 +1,30 @@
+#webdevelopment_heading{
+    color:crimson;
+    /* font properties */
+    font-size: 100px;
+    font-weight: bold;
+    font-style: normal;
+    font-variant: normal;
+
+    /* text properties */
+    text-align:center;
+    /* text decoration specific properties */
+    text-decoration-line: underline;
+    text-decoration-thickness: solid;
+    text-decoration-style:solid ;
+    text-decoration-color: blue;
+    /* text decoration shorthand property */
+    /* text decoration line thickness style color */
+    text-decoration:overline 20px wavy blue ;
+    text-transform: capitalize;
+    text-shadow: 0px 0px 20px greenyellow;
+    letter-spacing: 10px;
+}
+
+#web_development_paragraph{
+    font-size: 40px;
+    word-spacing: 30px;
+    line-height: 90px;
+    text-align: justify;
+    text-indent: 200px;
+}

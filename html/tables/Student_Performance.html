@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Performance Table</title>
+</head>
+<body>
+     <h1 style="text-align: center;">Student Academic Performance Report-2025</h1>
+     <table style="border: 5px solid black; font-size: 30px; border-collapse: collapse ; text-align: center;width: 100%;height: 250px;">
+        <thead style="background-color: aliceblue;">
+            <!-- 1st row  -->
+            <tr>
+                <th style="border:1px solid black" rowspan="2">Student Name</th>
+                <th style="border:1px solid black" rowspan="2">Roll no</th>
+                <th style="border:1px solid black" colspan="4">Subjects</th>
+                <th style="border:1px solid black" rowspan="2">Total</th>
+                <th style="border:1px solid black" rowspan="2">Grade</th>
+            </tr>
+            <tr>
+                <th style="border: 1px solid black;">Math</th>
+                <th style="border: 1px solid black;">Science</th>
+                <th style="border: 1px solid black;">English</th>
+                <th style="border: 1px solid black;">Projects</th>
+            </tr>
+        </thead>
+        <tbody> 
+            <!-- 2nd row  -->
+            <tr>
+                <td style="border: 1px solid black;" rowspan="2">Rahul</td>
+                <td style="border: 1px solid black;" rowspan="2">A101</td>
+                <td style="border: 1px solid black;">95</td>
+                <td style="border: 1px solid black;">89</td>
+                <td style="border: 1px solid black;">92</td>
+                <td style="border: 1px solid black;">
+                    <!-- sub table projects  -->
+                     <table style="border: 1px solid black;border-collapse: collapse;">
+                        <tbody>
+                            <tr>
+                                <td style="border: 1px solid black ">AI</td>
+                                <td style="border: 1px solid black ">20</td>
+                            </tr>
+                            <tr>
+                                <td style="border: 1px solid black ">Web</td>
+                                <td style="border: 1px solid black ">18</td>
+                            </tr>
+                        </tbody>
+                     </table>
+                </td>
+                <td style="border: 1px solid black;">314</td>
+                <td style="border: 1px solid black;">A</td>
+            </tr>
+            <tr>
+                <td colspan="6" style="background-color: aliceblue;"> <i>Excellent Performance in all subjects</i></td>
+            </tr>
+            <!-- 3rd row  -->
+             <tr>
+                <td style="border: 1px solid black;">Robin Sharma</td>
+                <td style="border: 1px solid black;">A102</td>
+                <td style="border: 1px solid black;">85</td>
+                <td style="border: 1px solid black;">78</td>
+                <td style="border: 1px solid black;">80</td>
+                <td style="border: 1px solid black;">
+                    <!-- sub table projects  -->
+                     <table style="border: 1px solid black ;border: 1px solid black;border-collapse: collapse;">
+                        <tbody>
+                            <tr>
+                                <td style="border: 1px solid black" >AI</td>
+                                <td style="border: 1px solid black" >19</td>
+                            </tr>
+                            <tr>
+                                <td style="border: 1px solid black" >Web</td>
+                                <td style="border: 1px solid black" >17</td>
+                            </tr>
+                        </tbody>
+                     </table>
+                </td>
+                <td style="border: 1px solid black;">279</td>
+                <td style="border: 1px solid black;">B+</td>
+             </tr>
+             <!-- 3rd row  -->
+              <tr style="background-color: aliceblue;">
+                <td  style="border: 1px solid black; text-align: right;"colspan="6" ><b>Average Score</b></td>
+                <td style="border: 1px solid black;">296.5</td>
+                <td style="border: 1px solid black;">----</td>
+              </tr>
+        </tbody>
+     </table>
+</body>
+</html>
